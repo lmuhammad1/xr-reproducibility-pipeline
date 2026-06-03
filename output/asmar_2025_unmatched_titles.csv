@@ -1,0 +1,8 @@
+Number,Source CSV Paper Title,Best Candidate PDF,Match Score,Reason
+1,Dynamic Eyebox Steering for Improved Pinlight AR Near-eye Displays,Frequencyaware Uncertainty Gaussian Splatting for Dynamic Scene Reconstruction.pdf,0.298,Best score below threshold 0.58
+11,Parameter-Free Neural Lens Blur Rendering for High-Fidelity Composites,Enhanced Adaptive Subdivision for Dynamic Mesh Compression to Improve Visual Quality in VRAR Rendering.pdf,0.277,Best score below threshold 0.58
+30,Dynamic Measurement of Visitor Behavioral Engagement in Informal Environments Using Head-Mounted Displays,HaHeAE Learning Generalisable Joint Representations of Human Hand and Head Movements in Extended Reality.pdf,0.346,Best score below threshold 0.58
+132,Automated Scalable Brightness and Black Offset Seamlessness for Multi-Projector Displays,See What I Mean Mobile EyePerspective Rendering for Optical Seethrough Headmounted Displays.pdf,0.277,Best score below threshold 0.58
+203,A Multi-Sensor Approach for Cognitive Load Assessment in Mobile Augmented Reality,Crossmedia Color Appearance Reproduction in Optical SeeThrough Augmented Reality.pdf,0.397,Best score below threshold 0.58
+228,A Handheld Stiffness Display with a Programmable Spring and Electrostatic Clutches for Haptic Interaction in Virtual Reality,HaptiCeiling An Encounteredtype Overhead Haptic Interface in Virtual Reality.pdf,0.385,Best score below threshold 0.58
+231,Why Slow Feels Fast and Fast Feels Slow: Evaluating and Predicting Speed Misperception,Heart Flows with Zen Exploring Multimodal Mixed Reality to Promote the Inheritance and Experience of Cultural Heritage.pdf,0.192,Best score below threshold 0.58

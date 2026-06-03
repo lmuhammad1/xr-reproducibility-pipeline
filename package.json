@@ -1,0 +1,35 @@
+{
+  "name": "xr-reproducibility-pipeline",
+  "version": "1.0.0",
+  "description": "Pipeline for collecting XR conference papers and analyzing reproducibility and replicability.",
+  "main": "src/commands/run-pipeline.js",
+  "scripts": {
+    "collect": "node src/commands/collect-papers.js",
+    "download": "node src/commands/download-papers.js",
+    "analyze": "node src/commands/analyze-reproducibility.js",
+    "summarize": "node src/commands/summarize-reproducibility.js",
+    "pipeline": "node src/commands/run-pipeline.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "xr",
+    "reproducibility",
+    "replicability",
+    "conference-papers",
+    "playwright",
+    "openai"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "csv-parser": "^3.2.0",
+    "csv-writer": "^1.6.0",
+    "dotenv": "^17.4.2",
+    "exceljs": "^4.4.0",
+    "openai": "^6.34.0",
+    "pdf-parse": "^2.4.5",
+    "playwright": "^1.59.1",
+    "string-similarity": "^4.0.4"
+  }
+}

@@ -1,0 +1,14 @@
+Metric,Count,Percent of analyzable reports
+Total reports in output,89,
+Analyzable reports,89,100.0%
+Error rows,0,0.0%
+Replication package = Y,18,20.2%
+Replication package = N,71,79.8%
+Replicable from description = Y,47,52.8%
+Replicable from description = N,42,47.2%
+2x2: package Y and replicable Y,11,12.4%
+2x2: package Y and replicable N,7,7.9%
+2x2: package N and replicable Y,36,40.4%
+2x2: package N and replicable N,35,39.3%
+Distinct repository/artifact URLs,18,20.2%
+Package Y rows with valid URL,18,20.2%

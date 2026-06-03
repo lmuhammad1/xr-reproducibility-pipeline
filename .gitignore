@@ -1,0 +1,27 @@
+node_modules/
+.env
+.DS_Store
+.browser-profile/
+
+# Publisher PDFs and browser/session artifacts
+downloads/
+
+# Office / local export artifacts
+*.docx
+*.xlsx
+*.numbers
+*.pdf
+
+# Report/manuscript drafts kept local
+reports/faculty_report_overleaf.tex
+reports/faculty_report_updated.md
+reports/XR_Reproducibility_Replicability_Faculty_Report.docx
+reports/faculty_report_updated.docx
+
+# macOS editor clutter
+*.swp
+*.swo
+
+# Local verification caches
+.pycache/
+__pycache__/

@@ -1,0 +1,90 @@
+Number,Paper Title
+1,SpatialMouse: A Hybrid Pointing Device for Seamless Interaction across 2D and 3D Spaces
+2,Gated Temporal Shifts with Depth-Efficient Channel Attention for Real-Time Hand-Gesture Interaction
+3,Enhancing the Sensation of Depth in Mid-Air Image Interactions with Pictorial Depth Cues
+4,Enhancing Freehand VR Interaction Using Fingertip Deformation on User Performance
+5,Trade-offs in Virtual Grasping: The Interplay of Interaction Fidelity and Object Affordance
+6,Effects of Virtual Controller Representation and Virtuality on Selection Performance in Extended Reality
+7,Beyond Controllers: Exploring On-Body Micro-Gestures for Mixed Reality Adventure Gameplay
+8,Rethinking Gesture Recognition: Toward Fatigue-Aware sEMG Gesture Recognition for VR Interaction
+9,Freehand Sketch-Based 3D Reconstruction with Contour Constraints via Elastic Metrics
+10,Not All WIP Are Perceived Equally: Different Speed Expectations in Seated Walk-in-Place Locomotion
+11,VisionPort: Enhancing Building-Scale Indoor Navigation through Obstacle-Removing Point-and-Teleport Techniques
+12,Static or Temporal? Semantic Scene Simplification to Aid Wayfinding in Immersive Simulations of Bionic Vision
+13,From Lab to Sidewalk: Exploring AR Interaction Techniques Outdoors and in Motion using Fitts’ Law
+14,BroomBroom! Evaluation of Leaning and Controller-based Locomotion for Flying in Virtual Reality
+15,Tunnels vs. Wires: A Comparative Analysis of Two 3D Steering Tasks in Virtual Environments
+16,"IGUANA: Immersive Guidance, Navigation, and Control for Consumer UAV"
+17,Beyond Parabolas: Linear Pointer Teleportation for Vertical Navigation in VR
+18,You Have Arrived… Kind of: Investigating the Limits of Undetectable Destination Displacement During Teleportation
+19,Unmanned Aerial Vehicles Control in a Digital Twin: Exploring the Effect of Different Points of View on User Experience in Virtual Reality
+20,Investigating the Effect of Prior Exposure and Fidelity on Quality and Realism Perception of VR Digital Twins
+21,An In-the-Wild Accessibility Evaluation of Apple Vision Pro for Deaf or Hard of Hearing Users
+22,Design and Evaluation of a Mixed Reality Biofeedback System for Home-Based Physiotherapy Exercises
+23,A Systematic Mapping Study on the Joint Use of AI and VR in Stroke Care
+24,The Impact of Sensory Levels on Presence and Cybersickness in Virtual Reality
+25,Ghost in the VR Shell: Capturing Spectral Cardio-Respiratory Rates from Subtle VR Device Movements
+26,See It and Hear It: Multimodal Guidance in MR-Based Neurosurgical Simulation for Skill Retention
+27,A Feasibility and Impact Investigation of Continuous Subjective Cybersickness Feedback Reporting
+28,The Importance of Cueing While Visually Searching a 360 Degree Environment for Multiple Targets in the Presence of Distractors
+29,Empirical Study of Virtual Reality and Desktop Systems for Qualitative Editing of 3D Meshes: Impacts of Expertise and Context
+30,Perceiving Multilingual Text in Virtual Reality: Glyph Complexity and Font Effects on Preferred Viewing Distance
+31,Assessing Redundant Interface Designs for Precise Number Input in Virtual Reality
+32,SnapSteer: A Bimanual 3D Manipulation Interface with Limitable Motion Degrees of Freedom
+33,Reimagining Go-Go: Effects of Signifiers in VR Selection Techniques
+34,Beyond the Portal: Enhancing Recognition in Virtual Reality Through Multisensory Cues
+35,CONTEXT-GAD: A Context-Aware Gaze Adaptive Dwell model for Gaze-based Selections in XR Environments
+36,Saccaidance: Saccade-Aware Pattern Embedding for Gaze Guidance on High-Speed Displays
+37,Five-day research-in-the-wild observation of notifications on smartglasses: A double edged sword
+38,Higher Cognitive Load Increases Unintended Positional Drift during Navigation in Virtual Reality
+39,Should we break the illusion? A study on non-diegetic audio in immersive informal learning
+40,Exploring How Prior Knowledge and Presence Shape Transfer of a Reversed Size-Weight Illusion From Virtual to Real
+41,AR-TMT: Investigating the Impact of Distraction Types on Attention and Behavior in AR-based Trail Making Test
+42,Errors matter! The influence of Error Frequency and Timing on Fluency and Workload in a Virtual Human-Cobot Collaboration Environment
+43,How a task-blind adaptive VR system can improve users’ task performance: an assisted immersive analytics use case
+44,Guiding Attention in VR: Comparing the Effect of Peripheral and Central Cues on Presence and Workload
+45,"PatchFusionVR: Multitask Prediction of User Gaze, Reaction Time, and Cognitive Load in Virtual Reality from Multimodal Signals"
+46,TangiAR: Markerless Tangible Input for Immersive Augmented Reality with Everyday Objects
+47,A Study of Performance and Interaction Patterns in Hand and Tangible Interaction in Tabletop Mixed Reality
+48,Manipulating Stiffness Perception of Compliant Objects While Pinching in Virtual Reality
+49,Impact of passive haptics on task performance: of the effect of technological evolution
+50,Haptree : A haptic experience design space
+51,Inducing the Presence of Rear Objects through Changes in Auditory Stimuli Using a Virtual Sound-Absorbing Wall
+52,Quantifying the Effect of Thermal Illusions in Virtual Reality
+53,Understanding Latency Sensitivity in Thermal and Tactile Feedback for Multimodal Haptics in VR
+54,Animated Transitions for Abstract and Concrete Immersive Visualizations: A Design Space and Experiment
+55,A Low-Latency Volumetric Display and Its Application to an Augmented Reality Mirror
+56,Investigating Resolution Strategies for Workspace-Occlusion in Augmented Virtuality
+57,Investigating Seamless Transitions Between Immersive Computational Notebooks and Embodied Data Interactions
+58,Interacting Beyond Reach: Multi-Perspective Augmented Reality for Precise Virtual Border Definition in Constrained Spaces
+59,Towards an Embodied Composition Framework for Organizing Immersive Computational Notebooks
+60,Enhancing Spatial Understanding in Mixed-Reality Presentations
+61,Towards Understanding how Changing Translation Gain Affects Detection Thresholds
+62,Enhancing Immersive Virtual Reality Experiences with Multiple Tasks Prediction Using Pre-Trained Large Foundation Models
+63,Effects of Embodying Emotional Avatars on Thermophysiological Responses and Affective State in Virtual Reality
+64,Effects of Co-speech Gesture Size of Virtual Agents on Persuasive Communication
+65,Detecting Natural Emotions in Virtual Reality Through Facial Movement Analysis
+66,Social Pseudo-Haptics in Collaborative Virtual Reality: Using Delay to Signal Effort Attribution
+67,A Silent Negotiator? Cross-cultural VR Evaluation of Smart Pole Interaction Units in Dynamic Shared Spaces
+68,Toward Multimodal Asynchronous Collaboration in XR Artistic Creation with S.P.A.R.K
+69,Exploring Bichronous Collaboration in Virtual Environments
+70,ArithMotion: Peer-Relative Motion Generation for Social VR via Arithmetic Metaphor
+71,Enhancing the Audience Experience for VR and AR Theatre with AI-generated Subtitles
+72,The 2×2 of Being Me and You: How the Combination of Self and Other Avatars and Movements Alters How We Reflect on Ourselves in VR
+73,Investigating How to Control Virtual Spiders While Embodying Them in Virtual Reality
+74,"Evaluating the Impact of Perspectives, Mirrors and Avatars in Virtual Reality Movement Training"
+75,"Joining the Circle: Human Entry Behavior in a Mixed Reality F-Formation with Agent, Avatar, and Human Partners"
+76,How Avatar User Visual Incongruities Impact the Sense of Embodiment in Virtual Reality: A Systematic Review
+77,"I feel you: The Impact of Emotional Virtual Characters on Emotional State, Player Experience, and Connectedness in VR Games"
+78,Co-embodied Mirroring: Investigating the Effects of Movement Blending on Partner Impressions in Virtual Environments
+79,Compensating Motion-Induced Errors in Smartphone-Based VR Avatar Reconstruction
+80,When to Call the LLM: Adaptive Speech Interfaces for Natural Language Input in eXtended Reality Environments
+81,Predictability-Aware Motion Prediction for Edge XR via High-Order Error-State Kalman Filtering
+82,Synthesizing Evidence-Based AR Design Recommendations and Identifying Gaps in Practice
+83,Beyond the Headset: A Systematization of Knowledge on Extended Reality Privacy and Security in Healthcare
+84,User Identification in Virtual Reality through Behavioral Biometrics and the Influence of Colocated Interactions
+85,Towards Secure and Usable XR Authentication Schemes for Head-Mounted Displays: A Co-Creation Study with Experts
+86,"Shadow-Free Projection with Blur Mitigation on Dynamic, Deformable Surfaces"
+87,Motion Forecasting Attacks on Behavioral Biometric Authentication Systems in Virtual Reality
+88,"Not Just Who You Are, but Where and How: Modeling XR Authentication Scenarios"
+89,When AR Hinders Performance: The Hidden Costs of Video-See-Through Displays

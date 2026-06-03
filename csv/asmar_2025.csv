@@ -1,0 +1,234 @@
+Number, Paper Title
+1,Dynamic Eyebox Steering for Improved Pinlight AR Near-eye Displays
+2,GS-ProCams: Gaussian Splatting-Based Projector-Camera Systems
+3,Multi-illumination-interfered Neural Holography with Expanded Eyebox
+4,A Handheld Stiffness Display with a Programmable Spring and Electrostatic Clutches for Haptic Interaction in Virtual Reality
+5,Virtual Roomie: Immersive Layout Co-design with a Virtual Agent
+6,HAT Swapping: Virtual Agents as Stand-ins for Absent Human Instructors in Virtual Training
+7,"Laughing Together: A Pilot Study on the Role of Virtual Agents in Emotional Contagion, Conformity, and Opinion Shaping in a Virtual Stand-Up Comedy Club"
+8,An Embodied AR Navigation Agent: Integrating BIM with Retrieval-Augmented Generation for Language Guidance
+9,Enhanced Velocity Field Modeling for Gaussian Video Reconstruction
+10,Real-Time Physically-Based Relighting and Composition of Radiance Fields with Proxy Meshes
+11,Parameter-Free Neural Lens Blur Rendering for High-Fidelity Composites
+12,Radiance Fields in XR: A Survey on How Radiance Fields are Envisioned and Addressed for XR Research
+13,How Spatial Ability Affects Response to Gaze-Adaptive Cueing in Mixed Reality Spatial Navigation
+14,A Multi-Sensor Approach for Cognitive Load Assessment in Mobile Augmented Reality
+15,Measuring Rotational Inertia in HMDs: Calculation of Torque as an Unobtrusive Indicator of Expended Effort in Virtual Environments
+16,Augmented Reality Visualization Techniques for Search and Rescue: Findings from a User Study with Subject Matter Experts
+17,Automated Scalable Brightness and Black Offset Seamlessness for Multi-Projector Displays
+18,Enhancing Pseudo-Haptics on the Hand by Viewpoint Shifts in VR
+19,ThumbShift: Modulating Perceived Object Properties through Dynamic Thumb Repositioning
+20,Design and Evaluation of Pseudo-Haptic Techniques for Simulating Surface Stickiness in VR
+21,The Effect of Realism on Hand Redirection in Immersive Environments
+22,TouchWalker: Real-Time Avatar Locomotion from Touchscreen Finger Walking
+23,"Big Frog Vibes: Jumping Superhuman Distances Forward, Vertically and Sideways in VR Using Comfortably High Translational Gain"
+24,Isometric and Elastic Balance Boards for Virtual Reality Locomotion
+25,Exploring Pointing and Confirmation Techniques for Teleportation Across Varying Elevations in Virtual Reality
+26,An Evaluation of Movement Data Analysis Techniques for Virtual Reality
+27,OpenFLAME: Federated Visual Positioning System to Enable Large-Scale Augmented Reality Applications
+28,XR Reality Check: What Commercial Devices Deliver for Spatial Tracking
+29,Don’t look at me like that— How AR face recognition changes our social behaviour.
+30,Dynamic Measurement of Visitor Behavioral Engagement in Informal Environments Using Head-Mounted Displays
+31,"Gender Congruence and Social Context in XR: Effects on Partner Preference, Warmth, Competence, and Uncanniness"
+32,Entering Your Space: How Agent Entrance Styles Shape Social Presence in AR
+33,Portable Silent Room: Exploring VR Design for Anxiety and Emotion Regulation for Neurodivergent Women and Non-Binary Individuals
+34,“I was truly able to express the image of myself that I have within”: Exploring VR Group Therapy Approaches with the LGBTQIA+ community
+35,MetaRoundWorm: A Virtual Reality Escape Room Game for Learning the Lifecycle and Immune Response to Parasitic Infections
+36,ZonAware: Identifying Zoning Out and Increasing Engagement in Upper Limb Virtual Reality Rehabilitation
+37,Bichronous Collaboration: Across Time and Space Workflow for Physical Tasks Using Spatiotemporal Cues
+38,VR Onboarding Procedures for Multiple Collocated Users: See-Through Tutorials and Group Transitions
+39,"Shared, Replicated, or Separated? A Comparative Study of Virtual Workspace Configurations for Collaborative Hands-On Learning"
+40,PACT: Modeling Coordination Dynamics in Scale-Asymmetric Virtual Reality Collaboration
+41,Enhancing Learning and Knowledge Retention of Abstract Physics Concepts with Virtual Reality
+42,LiteAT: A Data-Lightweight and User-Adaptive VR Telepresence System for Remote Education
+43,Understanding Collaborative Learning of Molecular Structures in AR
+44,Xstudio - A Collaborative Metaverse-Based Tool for Automotive Design and Engineering
+45,The Effect of Haptic Feedback in an Immersive Microsurgery Simulator on VR Training and Skill Transfer
+46,Cross-Reality for Autonomous Mobility in Autistic Individuals: Evaluating At-Home VR Training and In-Situ AR Support in a Field Study
+47,P-MARS: Design of a VR-Based Rehabilitation System for Children with Autism and Its Longitudinal Tracking Evaluation
+48,VRTennis: Forehand Training in Virtual Reality with Rule-Based Motion Analysis and Multimodal Feedback
+49,The Impact of Performance-Specific Feedback from a Virtual Coach in a Virtual Reality Exercise Application
+50,Virtual Museum Tour Agent: Effects of Responsiveness and Awareness
+51,The Effect of Crowds on Peripersonal Space and Interpersonal Distance in Immersive Virtual Environments
+52,Let’s Do It My Way: Effects of Personality and Age of Virtual Characters
+53,"Visual and Auditory Feedback of Vibration, and Particle Effects for Enhancing Pseudo-Haptic Button Interaction in VR"
+54,Visuo-Tactile Feedback with Hand Outline Styles for Modulating Affective Roughness Perception
+55,Audiovisual Disparities in VR: Impact on Spatial Perception
+56,When Senses Collide: Investigating Modality Congruence and Interference Between Task and Notification in Augmented Reality
+57,Virtual Pass-through: Evaluating 3D Gaussian Splatting as an Alternative to Conventional Video Pass-through in Static Environments
+58,X-Mask: Improving Soft-Edge Occlusion in Optical See-Through Displays with Cross-Shaped Pinholes
+59,Enhanced Adaptive Subdivision for Dynamic Mesh Compression to Improve Visual Quality in VR/AR Rendering
+60,IntelliCap: Intelligent Guidance for Consistent View Sampling
+61,HeadZoom: Hands-Free Zooming and Panning for 2D Image Navigation Using Head Motion
+62,Designing Hand and Forearm Gestures to Control Virtual Forearm for User-Initiated Forearm Deformation
+63,Comparing Hand and Controller Avatars with Hand Tracking and Controller-Based Interaction
+64,AuxiScope: Handheld Augmented Reality Tablet as an Auxiliary Display for Large-Scale Display Systems
+65,HeadDepth: Gaze Raycasting with Head Pitch for Depth Control
+66,A Study of Multimodal Pen + Gaze Interaction Techniques for Shape Point Translation in Extended Reality
+67,Design Principles and Challenges for Gaze + Pinch Interaction in XR
+68,Facilitating the Exploration of Linearly Aligned Objects in Controller-Free 3D Environment with Gaze and Microgestures
+69,MyGO: Virtual Reality Locomotion Prediction using Multitask Learning
+70,Effects of Peripheral Optic Flow Location and Speed on Unintended Positional Drift during Walk-In-Place in VR
+71,Exploring Plausible Preference of Body-centric Locomotion with Reinforcement Learning in Virtual Reality
+72,Investigating the Effect of Visual Cue Density on Situational Awareness during Immersive Navigation
+73,Multimodal Contrastive Learning for Cybersickness Recognition Using Brain Connectivity Graph Representation
+74,Probabilistic Verification of Cybersickness in Virtual Reality Through Bayesian Networks
+75,Field Dependence as a Predictor of Cybersickness
+76,Beyond Supervised Limits: Semi-Supervised Cybersickness Prediction from Physiological Signals with Minimal Labeled Data
+77,MMG: Manipulation-aware Holistic Human Motion Generation from Sparse Tracking Signals
+78,Robustness of Self-Avatar Animation Beyond Sparse Tracking: Effects of Pose Estimator Discrepancies and Inaccuracies
+79,Crafting Dynamic Virtual Activities with Advanced Multimodal Models
+80,VRtalk: Real-time Interactive Intelligent Anime Avatars in Virtual Reality
+81,"Merging Bodies, Dividing Conflict: Body-Swapping in Mixed Reality Increases Closeness Yet Weakens the Joint Simon Effect"
+82,PresenceLens: Interpreting Dynamic Presence in Virtual Reality
+83,The Role of Visual Augmentation on Embodied Skill Acquisition Across Perspectives and Body Representations
+84,DPIK: User Embodiment of Dual-point Tracked Avatars Using Hand IK and Face Tracking for Smartphone AR Users
+85,Investigating Dynamics of Subjective Anxiety and Behavior due to Personal Space Violations and COVID-19-related Stressors in a Social VR Simulation
+86,"The Awe-some Spectrum: Self-Reported Awe Varies by Eliciting Scenery and Presence in Virtual Reality, and the User’s Nationality"
+87,Immersive Intergroup Contact: Using Virtual Reality to Enhance Empathy and Reduce Stigma Towards Schizophrenia
+88,Are You Empathizing with Me? Exploring External Expressions of Empathy in Interpersonal VR Communication
+89,Augmented Reality Productivity In-the-Wild: A Diary Study of Usage Patterns and Experiences of Working with AR Laptops in Real-World Settings
+90,Long-Term Experiences From Working with Extended Reality in the Wild
+91,The immersive Debriefing : Comparative evaluation of Full and Segmented Redo methods in Virtual Reality
+92,The State of Replication at IEEE ISMAR and IEEE VR: A Scoping Literature Review (2010 – 2024) and Online Survey
+93,LitForager: Exploring Multimodal Literature Foraging Strategies in Immersive Sensemaking
+94,Exploring Organizational Strategies in Immersive Computational Notebooks
+95,"DocVision: a Seamless, Cross-Device Immersive Active Reading Framework for Digital Academic Literature"
+96,How Do We Read Texts in VR?: The Effects of Text Segment Quantity and Social Distraction on Text Readability in Virtual Museum Contexts
+97,Adaptive Hand Visibility for Accurate 3D User Interactions in Virtual Environments
+98,The Effect of Hand Visibility in AR: Comparing Dexterity and Interaction with Virtual and Real Objects
+99,An Empirical Evaluation of How Virtual Hand Visibility Affects Near-Field Size Perception and Reporting of Tangible Objects in Virtual Reality
+100,MAGIC: A Method for Analyzing the Grammar of Incomplete Cues
+101,SliVR: A 360° VR-Hub for Fast Selections in Multiple Virtual Environments
+102,Revisiting Performance Models of Distal Pointing Tasks in Virtual Reality
+103,Magic-Tap: A Kinematics-Driven Virtual Hand Selection Technique in AR/VR
+104,Selection at a Distance Through a Large Transparent Touch Screen
+105,Navigation Pixie: Implementation and Empirical Study Toward On-demand Navigation Agents in Commercial Metaverse
+106,Effects of AI-Powered Embodied Avatars on Communication Quality and Social Connection in Asynchronous Virtual Meetings
+107,When LLMs Recognize Your Space: Research on Experiences with Spatially Aware LLM Agents
+108,The Impact of AI-Based Real-Time Gesture Generation and Immersion on the Perception of Others and Interaction Quality in Social XR
+109,"Exploring the Influence of Crowd Size across Different Tasks on User Performance, Experience and Social Presence in Shared Virtual Environments"
+110,Effects of Organizational and Behavioral Reactions of Virtual Crowds on Users’ Visual Attention in a Stressful Virtual Reality Simulation
+111,Rendering Togetherness: Embodied Social Synchronization in Multi-User VR
+112,Can People’s Brains Synchronize during Remote AR Collaboration?
+113,Visceral Notices and Privacy Mechanisms for Eye Tracking in Augmented Reality
+114,p-Blend: Privacy- and Utility-Preserving Blendshape Perturbation Against Re-identification Attacks in Virtual Reality
+115,PrivateXR: Defending Privacy Attacks in Extended Reality Through Explainable AI-Guided Differential Privacy
+116,Detecting Visual Information Manipulation Attacks in Augmented Reality: A Multimodal Semantic Reasoning Approach
+117,"The AI of the Beholder: Experience of Healthcare AI Robots is Shaped by User-Centred Factors, Not Their Visual Appearance"
+118,ReachVox: Clutter-free Reachability Visualization for Robot Motion Planning in Virtual Reality
+119,Extended Reality Check: Evaluating XR Prototyping for Human-Robot Interaction in Contact-Intensive Tasks
+120,RCLL-AR: Augmented Reality Support for Understanding Autonomous Processes in the RoboCup Logistics League
+121,When Is Self-Gaze Helpful? Examining Uni- vs Bi-directional Gaze Visualization in Collocated AR Tasks
+122,"Exploring Gaze Dynamics in VR Film Education: Gender, Avatar, and the Shift Between Male and Female Perspectives"
+123,Through the Expert’s Eyes: Exploring Asynchronous Expert Perspectives and Gaze Visualizations in XR
+124,Don’t Miss Notifications: Exploring Gaze Notifications for Virtual Reality Cooking Environment
+125,Zeitgebers-Based User Experience Analysis and Time Perception Modeling via Transformer in VR
+126,Rhythmic Interaction influences Synchrony Perception in VR
+127,Enhancing Dazzling Sensation through Pseudo-Blink and Afterimage Presentation in Virtual Reality
+128,Why Slow Feels Fast and Fast Feels Slow: Evaluating and Predicting Speed Misperception
+129,ArtSpeak: An Interactive AR Application for Lifelike Speaking with Art Portraits
+130,Emotional Art: Exploring a Novel Paradigm of artistic re-creation based on emotion capture in VR
+131,Icebreaking: Building Trust and Empathy with Virtual Museum Embodied Conversational Agents via Personalized Initial Interactions
+132,Automated Scalable Brightness and Black Offset Seamlessness for Multi-Projector Displays
+133,Design and Evaluation of a Virtual Agent for Interpersonal Emotion Regulation in VR
+134,Three Techniques for Enhancing Emotional Expression on Embodied Avatar Face in VR
+135,Exploring the Effects and Neurophysiological Characteristics of VR Emotion Regulation Strategies
+136,Behavioral and Symbolic Fillers as Delay Mitigation for Embodied Conversational Agents in Virtual Reality
+137,PanoFloor: reconstruction and immersive exploration of large multi-room scenes from a minimal set of registered panoramic images using denoised density maps
+138,DGDiff: Immersive 3D Indoor Scene Synthesis via Dialog-Graph Conditioned Diffusion
+139,Real-Time Photorealistic Style Transfer for Immersive VR Environments
+140,Fast SP-GS: Reconstructing Dynamic Scenes in Minutes
+141,Exploring and Modeling the Effects of Eye-Tracking Accuracy and Precision on Gaze-Based Steering in Virtual Environments
+142,Focus-Aware Task Guidance: Adaptive AR Instruction Playback via Gaze and Location Tracking
+143,A Bi-Directional Deep Learning Interface for Gaze-Controlled Wheelchair Navigation: Overcoming the Midas Touch Problem
+144,Will You Be Aware? Eye Tracking–Based Modeling of Situational Awareness in Augmented Reality
+145,"An Open Testbed for Mixed Reality Precise Rotation Guidance: Comparative case study of Arrow, Gestalt and Magnifier Cues"
+146,Improving Mid-Air Sketching in Room-Scale Virtual Reality with Dynamic Color-to-Depth and Opacity Cues
+147,MirrorPose: Enabling Full-body Gestures Interaction for Head-mounted Devices with a Full-length Mirror
+148,AR Surgical Navigation With Surface Tracing:Comparing In-Situ Visualization with Tool-Tracking Guidance for Neurosurgical Applications
+149,Impact of Avatar-Locomotion Congruence on User Experience and Identification in Virtual Reality
+150,The Honest Virtual Self? Effects of Avatar Personalization and Motor Control on Physiological Responses to Deceptive Behaviours
+151,Can the Perceived Capability of Your Virtual Avatar Enhance Exercise Performance?
+152,Zero-Sum vs. Positive-Sum: Effects of Inter-team Competition Modes and Haptic Feedback on Team Flow in Multi-team VR
+153,Investigating the Effects of Haptic Illusions in Collaborative Virtual Reality
+154,Touching the Virtual Dog: Effects of Active and Passive Haptic Feedback on Social Bonding and Presence in VR Pet Interaction
+155,What Makes Object Referencing Clear? Multimodal Strategies for Shared Understanding in XR Collaboration
+156,Toward a More Standardized Multi-directional Tapping Task in VR: The Effect of Target Depth
+157,"Influence of Object Height, Shadow and Adapting Luminance on Outdoor Depth Perception in Augmented Reality"
+158,Viewpoint-Tolerant Depth Perception for Shared Extended Space Experience on Wall-Sized Display
+159,Improving Pointing Accuracy for 3D Target Selection in Virtual Reality through Depth Perception Biases Correction
+160,EEG2Gaussian: Decoding and Visualizing Visual-Evoked EEG for VR Scenes Using 3D Gaussian Splatting
+161,Cross-Subject Cognitive Load Recognition in VR Using Multimodal Fusion with EEG and Eye-Tracking
+162,A Comprehensive Analysis of the Influence of Cognitive Load on Physiological Signals in Virtual Reality
+163,MIRAGE: Multimodal Intention Recognition and Admittance-Guided Enhancement in VR-based Multi-object Teleoperation
+164,Negotiated User-to-Group Teleportations in Social VR
+165,FootPorting: Exploring Foot-Based Teleportation Techniques for Seated Users in Confined Spaces
+166,The Relationship Between Time and Distance Perception in Egocentric Target-Selection-Based Teleportation
+167,SafeTeleport: Potential Field-Guided Teleportation for Personal Space Protection in Social VR
+168,Move Like an Ammonite: Personalizing Force Feedback for Avatar Embodiment in Virtual Reality
+169,What if Virtual Agents Had Scents? Users’ Judgments of Virtual Agent Personality and Appeals in Encounters
+170,PersoNo: Personalised Notification Urgency Classifier in Mixed Reality
+171,Application of Transitional Mixed Reality Interfaces: A Co-design Study with Flood-prone Communities
+172,Integrated Augmented and Virtual Reality Technologies for Realistic Fire Drill Training
+173,"Clean Training, Clear Skies: Virtual Reality Training for Expert Smoke Opacity Certification"
+174,Transforming Avalanche Rescue Training: Evaluating the Effectiveness of Virtual Reality Training in High-Stakes Environments
+175,Exploring the Effects of Augmented Reality Guidance Position within a Body-Fixed Coordinate System on Pedestrian Navigation
+176,“Do You Even Need a City Guide Anymore?” Expert Adoption of XR Technology for Guided City Tours
+177,Investigating Encoding and Perspective for Augmented Reality Motion Guidance
+178,ImmerJM: A 3D Design Tool for Creating User Journey Maps based on Immersive Virtual Environments
+179,DOF-Separation for 3D Manipulation in XR: Understanding Finger-Wrist Separation to Simultaneously Translate and Rotate Objects
+180,Exploring Body-Anchored Augmented Reality Interfaces Across Different Mobility and Social Contexts
+181,Handows: A Palm-Based Interactive Multi-Window Management System in Virtual Reality
+182,"Ada: A Distributed, Power-Aware, Real-Time Scene Provider for XR"
+183,Weighted-Area Based Alignment Metric for Redirected Walking in VR
+184,Have A Seat: An Enhanced Reactive Alignment of a Single Target’s Position and Angle from the User’s Perspective in VR
+185,Defying Gravity: Towards Gravitoinertial Retargeting of Acceleration for Virtual Vertical Motion in In-Car VR
+186,MR-CoCo: An Open Mixed Reality Testbed for Co-located Couple Product Configuration and Decision-Making – A Sailboat Case Study
+187,Birds of a Feather Augment Together: Exploring Sonic Links Between Real and Virtual Worlds in Audio Augmented Reality
+188,Sonify Anything: Towards Context-Aware Sonic Interactions in AR
+189,EgoTrigger: Toward Audio-Driven Image Capture for Human Memory Enhancement in All-Day Energy-Efficient Smart Glasses
+190,First-Person Vocal Auralisation in XR and Its Influence on Perceived Presence and Audio-Visual Quality
+191,Casual-VRAuth: A Design Framework Bridging Focused and Casual Interactions for Behavioral Authentication in Virtual Reality
+192,cLock: Single-Handed Two-Factor Authentication in VR Using Wrist Rotation and Multi-Finger Tapping
+193,“Everyone Knows You’re Watching P*rn”: Reflecting on First-hand User Accounts on the Use and Public Perception of In-Transit Passenger XR
+194,Siren Song: Acoustic Attacks on Pose Estimation in XR Headsets
+195,MRPilot: A Mixed-Reality System for Responsive Guidance of General Procedural Tasks
+196,SAMR: A Spatial-Augmented Mixed Reality Method for Enhancing Vision-Language Models in 3D Scene Understanding
+197,SGSG: Stroke-Guided Scene Graph Generation
+198,Multimodal Classification of Distraction in VR Learning: A Foundation for Real-Time Adaptation
+199,When One Eye Sees Less: Uncovering Perceptual Thresholds of Asymmetric Quality Degradation in 4K XR Displays
+200,Examining Eye Vergence During Perceived Depth Changes with Eye Tracking System in Optical See-Through Augmented Reality
+201,WarpVision: Using Spatial Curvature to Guide Attention in Virtual Reality
+202,How Accurate is the HoloLens 2? A Robotic Ground-Truth and Sensor Occlusion Evaluation
+203,A Multi-Sensor Approach for Cognitive Load Assessment in Mobile Augmented Reality
+204,See What I Mean? Mobile Eye-Perspective Rendering for Optical See-through Head-mounted Displays
+205,EVER: Edge-Assisted Auto-Verification for Mobile MR-Aided Operation
+206,Cardboard Controller: A Cost-Effective Method to Support Complex Interactions in Mobile VR
+207,VR as a ``Drop-In’’ Well-being Tool for Knowledge Workers
+208,Can AI Inspire Biophilic Design in Immersive Virtual Reality Workspaces to Enhance Well-being?
+209,"Experiencing Immersive Virtual Nature for Well-Being, Restoration, Performance, and Nature Connectedness: A Scoping Review"
+210,Neck Goes VRrr: Reducing Rotation-Induced Virtual Reality Sickness through Neck Muscle Vibrations
+211,Do Vibrotactile-Rendered Virtual Walking Sensations Reduce VR Cybersickness?
+212,Unwinding Rotations Reduces VR Sickness in Nonsimulated Immersive Telepresence
+213,"Sitting or standing in VR: About Comfort, Conflicts, and Hazards"
+214,HFM-GS: half-face mapping 3DGS avatar based real-time HMD removal
+215,AniDream: Generating Skeleton-Guided Anime Avatars from Text Prompts
+216,HaHeAE: Learning Generalisable Joint Representations of Human Hand and Head Movements in Extended Reality
+217,From Notation to Gesture: Virtual Conductor Gesture Generation in VR via Structured Score Semantics
+218,Towards Augmented Reality Support for Swarm Monitoring: Evaluating Visual Cues to Prevent Fragmentation
+219,Cross-media Color Appearance Reproduction in Optical See-Through Augmented Reality
+220,The Cost of Virtuality Switching: Searching for Physical and Virtual Targets in Optical-See-Through Augmented Reality
+221,Seeing What Matters: Attentional (Mis-)Alignment Between Humans and AI in VR-Simulated Prediction of Driving Accidents
+222,Dual Focus Multiscale Attention for Object Detection in Mixed Reality: Leveraging Customizable Synthetic Datasets
+223,EgoBlur: Blurry Egocentric XR Dataset for Robust Fast Hand Pose Estimation
+224,Scalable Object Detection in Mixed Reality using Incremental Re-training and One-shot 3D Annotation
+225,GSHOI Denoiser: Denoising Gaussian Hand-Object Interaction Rendering
+226,Passive Haptics Role in VR-Based Ergonomic Workplace Assessment
+227,Investigating the Potential of Haptic Props for 3D Object Manipulation in Handheld AR
+228,A Handheld Stiffness Display with a Programmable Spring and Electrostatic Clutches for Haptic Interaction in Virtual Reality
+229,HaptiCeiling: An Encountered-type Overhead Haptic Interface in Virtual Reality
+230,Spatiotemporal Calibration and Ground Truth Estimation for High-Precision SLAM Benchmarking in Extended Reality
+231,Why Slow Feels Fast and Fast Feels Slow: Evaluating and Predicting Speed Misperception
+232,Experience Level Influences User’s Criteria for Avatar Animation Realism
+233,“Heart Flows with Zen”: Exploring Multi-modal Mixed Reality to Promote the Inheritance and Experience of Cultural Heritage
