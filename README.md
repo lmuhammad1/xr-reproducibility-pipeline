@@ -2,6 +2,10 @@
 
 This repository contains the code and derived metadata used to collect XR conference paper titles, retrieve paper PDFs for locally authorized analysis, extract paper text, and generate structured reproducibility/replicability assessments.
 
+## License
+
+This project is released under the MIT License. See [`LICENSE`](./LICENSE).
+
 The project was used to analyze papers from:
 
 - IEEE VR 2025
